@@ -1,0 +1,28 @@
+.container {
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+}
+
+.container,
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.div {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.form {
+    border: 1px solid black;
+    padding: 50px;
+    border-radius: 20px;
+}
+
+.submit {
+    margin-top: 40px;
+}
